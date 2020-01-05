@@ -13,7 +13,7 @@ EOF
 source java11.sh
 ```
 
-### Maven 설치
+### Jenkins 설치
 ```
 sudo yum install wget -y
 ```
